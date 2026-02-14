@@ -20,3 +20,14 @@ A full-stack web application built with **Express.js**, **EJS**, and **MongoDB**
 - **Authentication:** JWT / Passport.js (optional)
 - **Other:** dotenv, nodemon, swagger-jsdoc for API documentation
 
+
+## Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/Hesraz99/Divar-clone.git
+cd divar-clone
+
+npm install
+
